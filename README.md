@@ -8,8 +8,8 @@ Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`,
 
 ## ⬇ Tải bản mới nhất
 
-- **Phiên bản mới nhất:** **v3.5.2** (`2026-12-23`)
-- **Tải trực tiếp bộ cài Windows (x64):** [CivilBIM-Setup-v3.5.2.exe](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.2/CivilBIM-Setup-v3.5.2.exe)
+- **Phiên bản mới nhất:** **v3.5.3** (`2026-12-24`)
+- **Tải trực tiếp bộ cài Windows (x64):** [CivilBIM-Setup-v3.5.3.exe](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.3/CivilBIM-Setup-v3.5.3.exe)
 - **Trang Releases:** [Xem tất cả các bản phát hành](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases)
 
 ### Hỗ trợ phiên bản CAD (gom gọn theo đời `.NET`)
@@ -20,7 +20,7 @@ Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`,
 ### Hướng dẫn cài đặt & cập nhật
 1. Cài đặt & đăng nhập sẵn ít nhất 1 AI Agent (khuyến nghị **Antigravity**).
 2. Lưu bản vẽ và **đóng toàn bộ cửa sổ AutoCAD / Civil 3D**.
-3. Chạy `CivilBIM-Setup-v3.5.2.exe` và tick chọn nhóm đời CAD cần cài (trình cài đặt tự phát hiện sẵn các đời CAD có trên máy).
+3. Chạy `CivilBIM-Setup-v3.5.3.exe` và tick chọn nhóm đời CAD cần cài (trình cài đặt tự phát hiện sẵn các đời CAD có trên máy).
 4. Mở lại AutoCAD / Civil 3D và gõ lệnh **`BOT`** để bắt đầu.
 
 ---
@@ -29,7 +29,8 @@ Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`,
 
 | Phiên bản | Ngày phát hành | Nội dung cập nhật chính | Bộ cài |
 |---|---|---|---|
-| **v3.5.2** *(Mới nhất)* | 2026-12-23 | • **Khóa cứng bảng màu ACI cho bản vẽ mặt cắt 2D:** tách hệ layer riêng **`CBIM_*`** (`CBIM_NET_BAO` màu `4`, `CBIM_DIM` màu `114`, `CBIM_GHICHU` màu `2`, `CBIM_TIEUDE` màu đỏ `1`, `CBIM_NET_DUT`/`CBIM_DUC_LO`/`CBIM_HATCH` màu `9`) và ép đồng bộ màu chuẩn ACI khi chèn vào Civil 3D, không còn bị lẫn màu layer cũ trong DWG. | [v3.5.2 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.2/CivilBIM-Setup-v3.5.2.exe) |
+| **v3.5.3** *(Mới nhất)* | 2026-12-24 | • **Tự động bật MCP mặc định khi mở `BOT` (không cần bấm tick, không hỏi cổng):** thay checkbox bằng badge hiển thị cố định cổng (`⚡ MCP :8080`, `:8081`...) trên thanh công cụ & header.<br>• Phiên CAD đầu tiên luôn dùng cổng **`8080`**; các phiên CAD mở song song tự cấp tuần tự **`8081 → 8082 → 8083...`** (hỗ trợ cả 2021–2027) và tự nối lại khi mở bản vẽ mới hoặc trước khi gửi tin nhắn. | [v3.5.3 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.3/CivilBIM-Setup-v3.5.3.exe) |
+| **v3.5.2** | 2026-12-23 | • **Khóa cứng bảng màu ACI cho bản vẽ mặt cắt 2D:** tách hệ layer riêng **`CBIM_*`** (`CBIM_NET_BAO` màu `4`, `CBIM_DIM` màu `114`, `CBIM_GHICHU` màu `2`, `CBIM_TIEUDE` màu đỏ `1`, `CBIM_NET_DUT`/`CBIM_DUC_LO`/`CBIM_HATCH` màu `9`) và ép đồng bộ màu chuẩn ACI khi chèn vào Civil 3D, không còn bị lẫn màu layer cũ trong DWG. | [v3.5.2 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.2/CivilBIM-Setup-v3.5.2.exe) |
 | **v3.5.1** | 2026-12-23 | • Đóng gói kèm trực tiếp **file Excel mẫu thống kê khối lượng ATGT (`1. THKL ATGT_HOAN_THIEN_V2 (3).xlsx`)** portable vào bộ cài và tự nhận diện đường dẫn/SHA-256 trên mọi máy cài đặt. | [v3.5.1 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.1/CivilBIM-Setup-v3.5.1.exe) |
 | **v3.5.0** | 2026-12-23 | • **Tích hợp trọn bộ MCP ATGT QCVN 41:2024 (`atgt` + `atgt-cad`) & 3 Skill ATGT** kèm CSDL QCVN 41, TCVN 4054, ruleset và thư viện 338 biển báo `.dwg` portable.<br>• Sửa cỡ chữ `MULTILEADER` (`scale=1.0`) và chuẩn hóa quy tắc Dim tách riêng từng bộ phận (Cổ/Thân/Đáy). | [v3.5.0 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.0/CivilBIM-Setup-v3.5.0.exe) |
 | **v3.4.1** | 2026-12-23 | • Cập nhật nhận diện thương hiệu & footer bảng chat `BOT` sang **`T27 JSC`** (`CivilBIM v3.4.1 · © T27 JSC`). | [v3.4.1 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.4.1/CivilBIM-Setup-v3.4.1.exe) |
