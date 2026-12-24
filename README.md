@@ -1,6 +1,6 @@
 # CivilBIM — Kênh Phát Hành Chính Thức (© T27 JSC)
 
-Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`, cầu nối MCP đa cổng, dựng 3D Solid, xuất bản vẽ mặt cắt 2D native 1:1, thiết kế ATGT QCVN 41:2024 trọn gói & xuất IFC 4.3 chuẩn QĐ 1986) cho **Autodesk AutoCAD & Civil 3D 2021–2027**.
+Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`, cầu nối MCP đa cổng, dựng 3D Solid, xuất bản vẽ mặt cắt 2D & 3D cắt bổ có bố trí cốt thép native 1:1, thiết kế ATGT QCVN 41:2024 trọn gói & xuất IFC 4.3 chuẩn QĐ 1986) cho **Autodesk AutoCAD & Civil 3D 2021–2027**.
 
 > ⚠️ Kho này chỉ chứa bộ cài đặt (`.exe`) và manifest cập nhật (`latest.json`), không chứa mã nguồn.
 
@@ -8,19 +8,19 @@ Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`,
 
 ## ⬇ Tải bản mới nhất
 
-- **Phiên bản mới nhất:** **v3.5.3** (`2026-12-24`)
-- **Tải trực tiếp bộ cài Windows (x64):** [CivilBIM-Setup-v3.5.3.exe](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.3/CivilBIM-Setup-v3.5.3.exe)
+- **Phiên bản mới nhất:** **v3.5.4** (`2026-12-24`)
+- **Tải trực tiếp bộ cài Windows (x64):** [CivilBIM-Setup-v3.5.4.exe](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.4/CivilBIM-Setup-v3.5.4.exe)
 - **Trang Releases:** [Xem tất cả các bản phát hành](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases)
 
 ### Hỗ trợ phiên bản CAD (gom gọn theo đời `.NET`)
 - **AutoCAD / Civil 3D 2021–2024** (`.NET Framework 4.8`)
 - **AutoCAD / Civil 3D 2025–2026** (tự động nhận diện `.NET 8` / `.NET 10`)
-- **AutoCAD / Civil 3D 2027** (`.NET 10` — kèm trọn bộ dựng 3D Solid, xuất mặt cắt 2D native 1:1, ATGT QCVN 41:2024 trọn gói & IFC 4.3)
+- **AutoCAD / Civil 3D 2027** (`.NET 10` — kèm trọn bộ dựng 3D Solid, xuất mặt cắt 2D có cốt thép native 1:1, ATGT QCVN 41:2024 trọn gói & IFC 4.3)
 
 ### Hướng dẫn cài đặt & cập nhật
 1. Cài đặt & đăng nhập sẵn ít nhất 1 AI Agent (khuyến nghị **Antigravity**).
 2. Lưu bản vẽ và **đóng toàn bộ cửa sổ AutoCAD / Civil 3D**.
-3. Chạy `CivilBIM-Setup-v3.5.3.exe` và tick chọn nhóm đời CAD cần cài (trình cài đặt tự phát hiện sẵn các đời CAD có trên máy).
+3. Chạy `CivilBIM-Setup-v3.5.4.exe` và tick chọn nhóm đời CAD cần cài (trình cài đặt tự phát hiện sẵn các đời CAD có trên máy).
 4. Mở lại AutoCAD / Civil 3D và gõ lệnh **`BOT`** để bắt đầu.
 
 ---
@@ -29,7 +29,8 @@ Kho phát hành chính thức bộ cài đặt **CivilBIM** (Trợ lý AI `BOT`,
 
 | Phiên bản | Ngày phát hành | Nội dung cập nhật chính | Bộ cài |
 |---|---|---|---|
-| **v3.5.3** *(Mới nhất)* | 2026-12-24 | • **Tự động bật MCP mặc định khi mở `BOT` (không cần bấm tick, không hỏi cổng):** thay checkbox bằng badge hiển thị cố định cổng (`⚡ MCP :8080`, `:8081`...) trên thanh công cụ & header.<br>• Phiên CAD đầu tiên luôn dùng cổng **`8080`**; các phiên CAD mở song song tự cấp tuần tự **`8081 → 8082 → 8083...`** (hỗ trợ cả 2021–2027) và tự nối lại khi mở bản vẽ mới hoặc trước khi gửi tin nhắn. | [v3.5.3 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.3/CivilBIM-Setup-v3.5.3.exe) |
+| **v3.5.4** *(Mới nhất)* | 2026-12-24 | • **Xuất bản vẽ mặt cắt 2D & 3D cắt bổ có bố trí cốt thép (`bim_generate_drawing_sheet`):** tự nhận diện cốt thép, tách riêng khỏi HLR bê tông để chạy nhanh và không bị vỏ bê tông che khuất.<br>• Bổ sung layer **`CBIM_THEP`** (đỏ ACI `1`, nét đậm) và **`CBIM_THEP_DOT`** (chấm tròn `DONUT` cắt ngang), MLeader cốt thép trên MC B-B, thống kê thép trong hộp `GHI CHÚ` và tham số **`extra_job_ids`** gộp nhiều job bê tông + thép. | [v3.5.4 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.4/CivilBIM-Setup-v3.5.4.exe) |
+| **v3.5.3** | 2026-12-24 | • **Tự động bật MCP mặc định khi mở `BOT` (không cần bấm tick, không hỏi cổng):** thay checkbox bằng badge hiển thị cố định cổng (`⚡ MCP :8080`, `:8081`...) trên thanh công cụ & header.<br>• Phiên CAD đầu tiên luôn dùng cổng **`8080`**; các phiên CAD mở song song tự cấp tuần tự **`8081 → 8082 → 8083...`** (hỗ trợ cả 2021–2027) và tự nối lại khi mở bản vẽ mới hoặc trước khi gửi tin nhắn. | [v3.5.3 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.3/CivilBIM-Setup-v3.5.3.exe) |
 | **v3.5.2** | 2026-12-23 | • **Khóa cứng bảng màu ACI cho bản vẽ mặt cắt 2D:** tách hệ layer riêng **`CBIM_*`** (`CBIM_NET_BAO` màu `4`, `CBIM_DIM` màu `114`, `CBIM_GHICHU` màu `2`, `CBIM_TIEUDE` màu đỏ `1`, `CBIM_NET_DUT`/`CBIM_DUC_LO`/`CBIM_HATCH` màu `9`) và ép đồng bộ màu chuẩn ACI khi chèn vào Civil 3D, không còn bị lẫn màu layer cũ trong DWG. | [v3.5.2 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.2/CivilBIM-Setup-v3.5.2.exe) |
 | **v3.5.1** | 2026-12-23 | • Đóng gói kèm trực tiếp **file Excel mẫu thống kê khối lượng ATGT (`1. THKL ATGT_HOAN_THIEN_V2 (3).xlsx`)** portable vào bộ cài và tự nhận diện đường dẫn/SHA-256 trên mọi máy cài đặt. | [v3.5.1 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.1/CivilBIM-Setup-v3.5.1.exe) |
 | **v3.5.0** | 2026-12-23 | • **Tích hợp trọn bộ MCP ATGT QCVN 41:2024 (`atgt` + `atgt-cad`) & 3 Skill ATGT** kèm CSDL QCVN 41, TCVN 4054, ruleset và thư viện 338 biển báo `.dwg` portable.<br>• Sửa cỡ chữ `MULTILEADER` (`scale=1.0`) và chuẩn hóa quy tắc Dim tách riêng từng bộ phận (Cổ/Thân/Đáy). | [v3.5.0 (.exe)](https://github.com/Phucnguyentpbd/CivilBIM-Releases/releases/download/v3.5.0/CivilBIM-Setup-v3.5.0.exe) |
